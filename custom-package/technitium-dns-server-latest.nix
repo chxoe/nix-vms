@@ -9,7 +9,7 @@
 }:
 buildDotnetModule rec {
   pname = "technitium-dns-server";
-  version = "14.3.0";
+  version = "15.6.2";
 
   src = fetchFromGitHub {
     owner = "TechnitiumSoftware";

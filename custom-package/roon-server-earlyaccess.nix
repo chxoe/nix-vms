@@ -16,7 +16,7 @@
   stdenv,
 }:
 let
-  version = "2.74.1708";
+  version = "2.76.1735";
   urlVersion = builtins.replaceStrings [ "." ] [ "0" ] version;
 in
 stdenv.mkDerivation {
@@ -25,7 +25,7 @@ stdenv.mkDerivation {
 
   src = fetchurl {
     url = "https://download.roonlabs.com/updates/earlyaccess/RoonServer_linuxx64_${urlVersion}.tar.bz2";
-    hash = "sha256-j5rw9OUkF4Vdsfmi7j/x9i6aKSMDBZqIos1tzrq2h50=";
+    hash = "sha256-DNV00sa54YdlHS5wGjVrzpIIpF/ftbMb67Jr3Tpcw7A=";
   };
 
   dontConfigure = true;
